@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="05/12/2026 18:32:14" ReportInfo.Modified="05/12/2026 18:37:43" ReportInfo.CreatorVersion="2026.2.1.0">
+  <Dictionary>
+    <TableDataSource Name="Ремонти" ReferenceName="Ремонти" DataType="System.Int32" Enabled="true">
+      <Column Name="РемонтID" DataType="System.String"/>
+      <Column Name="ІнвНомер" DataType="System.String"/>
+      <Column Name="Дата_Подачі" DataType="System.DateTime"/>
+      <Column Name="Опис" DataType="System.String"/>
+      <Column Name="Дата_Вик" DataType="System.DateTime"/>
+      <Column Name="Результат" DataType="System.String"/>
+    </TableDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="37.8">
+      <TextObject Name="Text1" Left="28.35" Top="18.9" Width="245.7" Height="18.9" Text="Звіт по таблиці Ремонти Теслюк Б.В" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="40.47" Width="718.2" Height="21.57">
+      <TextObject Name="Text2" Left="28.35" Top="2.67" Width="94.5" Height="18.9" Border.Lines="All" Text="ІнвНомер" Font="Arial, 10pt"/>
+      <TextObject Name="Text4" Left="217.35" Top="2.67" Width="94.5" Height="18.9" Border.Lines="All" Text="Опис" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="311.85" Top="2.67" Width="94.5" Height="18.9" Border.Lines="All" Text="Дата_Вик" Font="Arial, 10pt"/>
+      <TextObject Name="Text3" Left="122.85" Top="2.67" Width="94.5" Height="18.9" Border.Lines="All" Text="Дата_Подачі" Font="Arial, 10pt"/>
+      <TextObject Name="Text6" Left="406.35" Top="2.67" Width="94.5" Height="18.9" Border.Lines="All" Text="Результат" Font="Arial, 10pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="64.7" Width="718.2" Height="24.23" DataSource="Ремонти">
+      <TextObject Name="Text8" Left="122.85" Top="5.33" Width="94.5" Height="18.9" Border.Lines="All" Text="[Ремонти.Дата_Подачі]" Font="Arial, 10pt"/>
+      <TextObject Name="Text9" Left="217.35" Top="5.33" Width="94.5" Height="18.9" Border.Lines="All" Text="[Ремонти.Опис]" Font="Arial, 10pt"/>
+      <TextObject Name="Text10" Left="311.85" Top="5.33" Width="94.5" Height="18.9" Border.Lines="All" Text="[Ремонти.Дата_Подачі]" Font="Arial, 10pt"/>
+      <TextObject Name="Text11" Left="406.35" Top="5.33" Width="94.5" Height="18.9" Border.Lines="All" Text="[Ремонти.Результат]" Font="Arial, 10pt"/>
+      <TextObject Name="Text7" Left="28.35" Top="5.33" Width="94.5" Height="18.9" Border.Lines="All" Text="[Ремонти.ІнвНомер]" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="91.6" Width="718.2" Height="26.9">
+      <TextObject Name="Text13" Left="28.35" Top="8" Width="94.5" Height="18.9" Text="[Page]" Font="Arial, 10pt"/>
+      <TextObject Name="Text12" Left="614.25" Top="8" Width="94.5" Height="18.9" Text="[Date]" Font="Arial, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

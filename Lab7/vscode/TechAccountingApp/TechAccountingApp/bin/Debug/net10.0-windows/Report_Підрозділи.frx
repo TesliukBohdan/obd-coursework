@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="05/08/2026 11:08:58" ReportInfo.Modified="05/12/2026 18:02:53" ReportInfo.CreatorVersion="2026.2.1.0">
+  <Dictionary>
+    <TableDataSource Name="Підрозділи" ReferenceName="Підрозділи" DataType="System.Int32" Enabled="true">
+      <Column Name="ПідрозділID" DataType="System.String"/>
+      <Column Name="Назва" DataType="System.String"/>
+    </TableDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="37.8">
+      <TextObject Name="Text1" Left="18.9" Top="18.9" Width="264.6" Height="18.9" Text="Звіт по Підрозділам Теслюк Б.В" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="40.47" Width="718.2" Height="18.9">
+      <TextObject Name="Text2" Left="9.45" Width="245.7" Height="18.9" Border.Lines="All" Text="Назва" Font="Arial, 10pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="62.03" Width="718.2" Height="28.35" DataSource="Підрозділи">
+      <TextObject Name="Text3" Left="9.45" Width="245.7" Height="28.35" Border.Lines="All" Text="[Підрозділи.Назва]" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="93.05" Width="718.2" Height="18.9">
+      <TextObject Name="Text4" Left="595.35" Width="94.5" Height="18.9" Text="[Date]" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="9.45" Width="94.5" Height="18.9" Text="[Page]" Font="Arial, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

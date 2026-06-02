@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="05/08/2026 11:18:19" ReportInfo.Modified="05/12/2026 18:07:48" ReportInfo.CreatorVersion="2026.2.1.0">
+  <Dictionary>
+    <TableDataSource Name="Техніка" ReferenceName="Техніка" DataType="System.Int32" Enabled="true">
+      <Column Name="ІнвНомер" DataType="System.String"/>
+      <Column Name="Назва" DataType="System.String"/>
+      <Column Name="ТипID" DataType="System.String"/>
+      <Column Name="ВиробникID" DataType="System.String"/>
+      <Column Name="ВідпПрацівникID" DataType="System.String"/>
+      <Column Name="Рік_Випуску" DataType="System.Int32"/>
+      <Column Name="Дата_Введення" DataType="System.DateTime"/>
+      <Column Name="Серійний_Ном" DataType="System.String"/>
+    </TableDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="37.8">
+      <TextObject Name="Text1" Top="9.45" Width="340.2" Height="18.9" Text="Звіт по таблиці Техніка Теслюк Б.В" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="40.47" Width="718.2" Height="18.9">
+      <TextObject Name="Text3" Left="94.5" Width="75.6" Height="18.9" Border.Lines="All" Text="Назва" Font="Arial, 10pt"/>
+      <TextObject Name="Text4" Left="170.1" Width="94.5" Height="18.9" Border.Lines="All" Text="Рік_Випуску" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="264.6" Width="94.5" Height="18.9" Border.Lines="All" Text="Дата_Введення" Font="Arial, 10pt"/>
+      <TextObject Name="Text6" Left="359.1" Width="94.5" Height="18.9" Border.Lines="All" Text="Серійний_Ном" Font="Arial, 10pt"/>
+      <TextObject Name="Text2" Width="94.5" Height="18.9" Border.Lines="All" Text="ІнвНомер" Font="Arial, 10pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="62.03" Width="718.2" Height="28.35" DataSource="Техніка">
+      <TextObject Name="Text7" Width="94.5" Height="28.35" Border.Lines="All" Text="[Техніка.ІнвНомер]" Font="Arial, 10pt"/>
+      <TextObject Name="Text8" Left="94.5" Width="75.6" Height="28.35" Border.Lines="All" Text="[Техніка.Назва]" Font="Arial, 10pt"/>
+      <TextObject Name="Text9" Left="170.1" Width="94.5" Height="28.35" Border.Lines="All" Text="[Техніка.Рік_Випуску]" Font="Arial, 10pt"/>
+      <TextObject Name="Text10" Left="264.6" Width="94.5" Height="28.35" Border.Lines="All" Text="[Техніка.Дата_Введення]" Font="Arial, 10pt"/>
+      <TextObject Name="Text11" Left="359.1" Width="94.5" Height="28.35" Border.Lines="All" Text="[Техніка.Серійний_Ном]" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="93.05" Width="718.2" Height="18.9">
+      <TextObject Name="Text12" Left="661.5" Width="94.5" Height="18.9" Text="[Date]" Font="Arial, 10pt"/>
+      <TextObject Name="Text13" Width="94.5" Height="18.9" Text="[Page]" Font="Arial, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

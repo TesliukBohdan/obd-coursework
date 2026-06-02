@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\techaccountingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\techaccountingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\techaccountingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|d:\\arbeit\\obd\\lab7\\vscode\\techaccountingapp\\techaccountingapp\\dynamiceditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8464E054-220B-C081-E000-22F2D13D9200}|TechAccountingApp\\TechAccountingApp.csproj|solutionrelative:techaccountingapp\\dynamiceditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\Form1.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\Form1.cs [Design]",
+              "RelativeToolTip": "TechAccountingApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T18:04:49.644Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DynamicEditForm.cs",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\DynamicEditForm.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\DynamicEditForm.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\DynamicEditForm.cs",
+              "RelativeToolTip": "TechAccountingApp\\DynamicEditForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T14:41:04.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TechAccountingApp.csproj",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\TechAccountingApp.csproj",
+              "RelativeDocumentMoniker": "TechAccountingApp\\TechAccountingApp.csproj",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\TechAccountingApp.csproj",
+              "RelativeToolTip": "TechAccountingApp\\TechAccountingApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T19:57:22.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\MainForm.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.cs [Design]",
+              "RelativeToolTip": "TechAccountingApp\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T19:19:04.055Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\MainForm.Designer.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.Designer.cs",
+              "RelativeToolTip": "TechAccountingApp\\MainForm.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwv7UAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T16:36:07.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\MainForm.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\MainForm.cs",
+              "RelativeToolTip": "TechAccountingApp\\MainForm.cs",
+              "ViewState": "AgIAAMgCAAAAAAAAAAAuwOwCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T19:19:17.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "TechAccountingApp\\Form1.cs",
+              "ToolTip": "D:\\Arbeit\\OBD\\Lab7\\vscode\\TechAccountingApp\\TechAccountingApp\\Form1.cs",
+              "RelativeToolTip": "TechAccountingApp\\Form1.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAowH0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:07:20.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
